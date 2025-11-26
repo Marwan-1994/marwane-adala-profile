@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marwane Adala | Software Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* --- General Styles --- */
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f5f5f5;
+    }
+    a { text-decoration: none; color: #007acc; }
+    h1, h2, h3 { margin: 0 0 10px; }
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+
+    /* --- Header --- */
+    header {
+      background-color: #007acc;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; max-width: 600px; margin: auto; }
+
+    /* --- Sections --- */
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .skills, .services, .projects, .certifications { display: flex; flex-wrap: wrap; justify-content: space-around; }
+    .card {
+      background: #fff;
+      padding: 20px;
+      margin: 10px;
+      flex: 1 1 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* --- Contact Form --- */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    button {
+      padding: 12px;
+      background-color: #007acc;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover { background-color: #005fa3; }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Marwane Adala</h1>
+    <p>Professional Software Developer | .NET & .NET Core | Azure & AWS Expert | 5x Azure Certified</p>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>I am a professional Software Developer with a proven track record of productivity and successful projects. I have built numerous services on both <strong>Azure</strong> and <strong>AWS</strong>, including Web APIs and data integration solutions. I am committed to delivering top-quality software with excellent communication and collaboration skills.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2 class="section-title">Skills & Expertise</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Software & Web Development</h3>
+        <p>Develop Web & Enterprise applications using .NET Technologies for companies like TotalEnergies, SAP, DXC.</p>
+      </div>
+      <div class="card">
+        <h3>Scrum & SDLC</h3>
+        <p>Participate in all phases of the software development lifecycle and Scrum ceremonies for efficient collaboration and delivery.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud & DevOps</h3>
+        <p>Azure & AWS expertise, including CI/CD setup with GitHub or Azure DevOps for automated build and deploy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2 class="section-title">What I Can Offer</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Cloud Migration</h3>
+        <p>Migrate your on-premises solutions to any cloud provider efficiently and securely.</p>
+      </div>
+      <div class="card">
+        <h3>Web Applications</h3>
+        <p>Build modern, high-performance, and secure web applications using the latest tools and standards.</p>
+      </div>
+      <div class="card">
+        <h3>Database Design</h3>
+        <p>Model, optimize, and secure databases for your clients and internal teams.</p>
+      </div>
+      <div class="card">
+        <h3>CI/CD Automation</h3>
+        <p>Configure GitHub or Azure DevOps pipelines for automated Build and Deploy processes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Middleware Migration - TotalEnergies</h3>
+        <p>Migrated middleware solutions from Azure to AWS, integrated services with SAP and other internal systems.</p>
+      </div>
+      <div class="card">
+        <h3>Enterprise Web Applications</h3>
+        <p>Developed Web APIs and enterprise modules for DXC and SAP clients using .NET Core and Azure/AWS services.</p>
+      </div>
+      <!-- Add more projects here -->
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <div class="certifications">
+      <div class="card">
+        <h3>Microsoft Azure Solutions Architect Expert</h3>
+      </div>
+      <div class="card">
+        <h3>Azure Developer Associate</h3>
+      </div>
+      <div class="card">
+        <h3>Azure Fundamentals</h3>
+      </div>
+      <!-- Add more certifications here -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Marwane Adala | Built with HTML & CSS
+  </footer>
+
+</body>
+</html>
