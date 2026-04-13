@@ -463,7 +463,7 @@
     <a href="#features">Features</a>
     <a href="#how">How it works</a>
     <a href="#pricing">Pricing</a>
-    <a href="#" class="btn-nav">Start free trial</a>
+    <a href="#waitlist" class="btn-nav">Join Waitlist 🚀</a>
   </div>
 </nav>
 
@@ -485,10 +485,10 @@
   <p>Never lose users because your API is down. Get instant alerts, monitor uptime, and stay in control.</p>
 
   <div class="hero-cta">
-    <a href="#pricing" class="btn-primary">Start free trial →</a>
+    <a href="#waitlist" class="btn-primary">Join the waitlist 🚀</a>
     <a href="#how" class="btn-secondary">See how it works</a>
   </div>
-  <p class="hero-note">14-day free trial · $5/month after · Cancel anytime</p>
+  <p class="hero-note">Free early access · No credit card · $5/month at launch</p>
 
   <!-- Dashboard preview -->
   <div class="hero-dashboard">
@@ -847,13 +847,87 @@
   </div>
 </section>
 
+<!-- WAITLIST -->
+<section id="waitlist" style="padding:100px 6vw;background:linear-gradient(160deg,#f0f7ff 0%,#f5fbf9 100%);text-align:center;">
+  <div style="display:inline-flex;align-items:center;gap:8px;padding:5px 16px;border-radius:100px;background:rgba(0,212,170,0.12);border:1px solid rgba(0,212,170,0.3);font-size:12px;font-weight:600;color:#008f72;margin-bottom:20px;">
+    🚀 Early Access
+  </div>
+
+  <h2 style="font-family:'DM Serif Display',serif;font-size:clamp(32px,4vw,52px);color:#060F1A;margin-bottom:16px;line-height:1.1;">
+    Join the waitlist
+  </h2>
+
+  <p style="font-size:18px;color:#5a7080;margin-bottom:8px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.6;">
+    Be the first to know when we launch
+  </p>
+  <p style="font-size:15px;color:#5a7080;margin-bottom:40px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.6;">
+    Get early access, exclusive features, and help shape the future of API monitoring.
+  </p>
+
+  <!-- Form -->
+  <div style="max-width:480px;margin:0 auto;">
+    <form id="waitlist-form" action="https://formspree.io/f/xpqkaran" method="POST" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <input
+        name="email"
+        type="email"
+        placeholder="your@email.com"
+        required
+        style="flex:1;min-width:240px;padding:14px 18px;font-size:15px;border:1.5px solid #d0e4f5;border-radius:10px;outline:none;font-family:'DM Sans',sans-serif;color:#0f172a;background:white;box-shadow:0 2px 8px rgba(12,68,124,0.06);"
+        onfocus="this.style.borderColor='#0C447C'"
+        onblur="this.style.borderColor='#d0e4f5'"
+      />
+      <input type="hidden" name="_subject" value="New PingyAPI Waitlist Signup!" />
+      <input type="hidden" name="_next" value="https://pingyapi.github.io/Api-monitor-landing/#waitlist-thanks" />
+      <button
+        type="submit"
+        style="padding:14px 28px;background:#0C447C;color:white;border:none;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap;box-shadow:0 4px 16px rgba(12,68,124,0.3);transition:all 0.2s;"
+        onmouseover="this.style.background='#185FA5'"
+        onmouseout="this.style.background='#0C447C'"
+      >
+        Join Waitlist →
+      </button>
+    </form>
+
+    <!-- Success message (hidden by default) -->
+    <div id="waitlist-success" style="display:none;align-items:center;justify-content:center;gap:10px;padding:16px 24px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:10px;margin-top:16px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+      <span style="font-size:15px;font-weight:500;color:#15803d;">You're on the list! We'll notify you at launch 🎉</span>
+    </div>
+
+    <!-- Social proof counter -->
+    <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-top:24px;">
+      <div style="display:flex;">
+        <div style="width:28px;height:28px;border-radius:50%;background:#0C447C;color:white;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;border:2px solid white;z-index:4;">TM</div>
+        <div style="width:28px;height:28px;border-radius:50%;background:#185FA5;color:white;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;border:2px solid white;margin-left:-8px;z-index:3;">SC</div>
+        <div style="width:28px;height:28px;border-radius:50%;background:#00D4AA;color:white;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;border:2px solid white;margin-left:-8px;z-index:2;">AK</div>
+        <div style="width:28px;height:28px;border-radius:50%;background:#334155;color:white;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;border:2px solid white;margin-left:-8px;z-index:1;">+24</div>
+      </div>
+      <span style="font-size:14px;color:#475569;font-weight:500;">🔥 <strong>27 developers</strong> already joined</span>
+    </div>
+
+    <p style="font-size:12px;color:#94a3b8;margin-top:14px;">No spam. Unsubscribe anytime.</p>
+  </div>
+</section>
+
 <!-- CTA FINAL -->
 <section class="cta-final">
   <h2>Start monitoring your APIs today</h2>
   <p>Join hundreds of small SaaS teams who trust PingyAPI to keep their APIs running.</p>
-  <a href="#" class="btn-white">Start free 14-day trial →</a>
-  <p class="cta-note">No credit card · Setup in 30 seconds · $5/month after trial</p>
+  <a href="#waitlist" class="btn-white">Join the waitlist →</a>
+  <p class="cta-note">Free early access · No credit card · $5/month at launch</p>
 </section>
+
+<script>
+// Show thank you message if redirected back with #waitlist-thanks
+if (window.location.hash === '#waitlist-thanks') {
+  document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('waitlist-form');
+    const success = document.getElementById('waitlist-success');
+    if (form) form.style.display = 'none';
+    if (success) success.style.display = 'flex';
+  });
+}
+</script>
 
 <!-- FOOTER -->
 <footer>
